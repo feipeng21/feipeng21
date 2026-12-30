@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="572" viewBox="0 0 1200 572" role="img" aria-label="彭飞工程数据看板：8 仓库 261 个合并请求、核心性能优化数据、49 篇掘金技术文章分布与累计增长曲线">
+  <style>
+    text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .mono { font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace; }
+    .pop, .seg, .bar, .trend, .area, .enddot {
+      animation-duration: 11s;
+      animation-iteration-count: infinite;
+      animation-fill-mode: both;
+      animation-timing-function: cubic-bezier(.22,1,.36,1);
+    }
+    .pop { transform-box: fill-box; transform-origin: center; }
+    .seg, .bar { transform-box: fill-box; transform-origin: left; animation-name: growBar; }
+    .trend { stroke-dasharray: 508.5; animation-name: drawLine; animation-timing-function: ease-out; }
+    .area { animation-name: fadeArea; }
+    .enddot { animation-name: fadeDot; }
+    .p0 { animation-name: pop0; }
+    .p1 { animation-name: pop1; }
+    .p2 { animation-name: pop2; }
+    .p3 { animation-name: pop3; }
+    .p4 { animation-name: pop4; }
+    .p5 { animation-name: pop5; }
+    .b1 { animation-delay: .12s; }
+    .b2 { animation-delay: .24s; }
+    .b3 { animation-delay: .36s; }
+    @keyframes pop0 { 0%,3%{opacity:0;transform:translateY(8px) scale(.9)} 11%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop1 { 0%,5%{opacity:0;transform:translateY(8px) scale(.9)} 13%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop2 { 0%,7%{opacity:0;transform:translateY(8px) scale(.9)} 15%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop3 { 0%,9%{opacity:0;transform:translateY(8px) scale(.9)} 17%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop4 { 0%,11%{opacity:0;transform:translateY(8px) scale(.9)} 19%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop5 { 0%,13%{opacity:0;transform:translateY(8px) scale(.9)} 21%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes growBar { 0%,12%{transform:scaleX(0);opacity:1} 26%,94%{transform:scaleX(1);opacity:1} 100%{transform:scaleX(1);opacity:0} }
+    @keyframes drawLine { 0%,18%{stroke-dashoffset:508.5;opacity:1} 38%,94%{stroke-dashoffset:0;opacity:1} 100%{stroke-dashoffset:0;opacity:0} }
+    @keyframes fadeArea { 0%,20%{opacity:0} 38%,94%{opacity:0.16} 100%{opacity:0} }
+    @keyframes fadeDot { 0%,35%{opacity:0} 40%,94%{opacity:1} 100%{opacity:0} }
+    @media (prefers-reduced-motion: reduce) {
+      .pop, .seg, .bar, .trend, .area, .enddot { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+      .area { opacity: 0.16 !important; }
+    }
+  </style>
+
+  <rect width="1200" height="572" rx="18" fill="#0d1117"/>
+
+  <!-- 顶部身份概览 -->
+  <text x="20" y="38" font-size="25" font-weight="800" fill="#f1f5f9">彭飞 · AI 全栈工程师</text>
+  <text x="1180" y="34" text-anchor="end" font-size="13.5" font-weight="600" fill="#6beddc" class="mono">访问主页 feifly.site ↗</text>
+  <text x="20" y="68" font-size="14" fill="#cbd5e1">重庆邮电大学移通学院 · 计算机科学与技术（2023–2027） · <tspan font-weight="700" fill="#f1f5f9">力鑫智能</tspan><tspan fill="#7d8fa8">（全栈实习中）</tspan> · 曾任佑驾创新 / 理灵智研实习生</text>
+
+  <!-- 错峰弹入技术标签 -->
+  <g class="pop p0">
+      <rect x="20" y="94" width="132" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="27" y="100" width="30" height="20" rx="5" fill="#3178c6"/>
+      <text x="42" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">TS</text>
+      <text x="65" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">TypeScript</text>
+    </g>
+    <g class="pop p1">
+      <rect x="164" y="94" width="138" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="171" y="100" width="30" height="20" rx="5" fill="#0ea5e9"/>
+      <text x="186" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">前端</text>
+      <text x="209" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">React · Vue</text>
+    </g>
+    <g class="pop p2">
+      <rect x="314" y="94" width="118" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="321" y="100" width="30" height="20" rx="5" fill="#14b8a6"/>
+      <text x="336" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">3D</text>
+      <text x="359" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">Three.js</text>
+    </g>
+    <g class="pop p3">
+      <rect x="444" y="94" width="196" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="451" y="100" width="30" height="20" rx="5" fill="#6366f1"/>
+      <text x="466" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">AI</text>
+      <text x="489" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">Codex · Antigravity</text>
+    </g>
+    <g class="pop p4">
+      <rect x="652" y="94" width="184" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="659" y="100" width="30" height="20" rx="5" fill="#d97706"/>
+      <text x="674" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">工具</text>
+      <text x="697" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">MCP · 自定义 Skill</text>
+    </g>
+    <g class="pop p5">
+      <rect x="848" y="94" width="152" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="855" y="100" width="30" height="20" rx="5" fill="#10b981"/>
+      <text x="870" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">全栈</text>
+      <text x="893" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">Node · Python</text>
+    </g>
+
+  <!-- 第一行左：多仓库并行交付 -->
+  <rect x="20" y="148" width="568" height="190" rx="15" fill="#121a29" stroke="#23324a"/>
+  <text x="42" y="180" font-size="16" font-weight="700" fill="#f1f5f9">多仓库并行交付</text>
+  <text x="566" y="180" text-anchor="end" font-size="12.5" fill="#6beddc" class="mono">8 仓 · 261 MR</text>
+  <text x="42" y="201" font-size="12" fill="#7d8fa8">覆盖 Web 后台、数字大屏、微信小程序、移动端与部分服务端接口</text>
+  <rect class="seg" x="42.0" y="218" width="250.9" height="12" rx="3" fill="#6beddc"/>
+    <rect class="seg" x="296.9" y="218" width="122.9" height="12" rx="3" fill="#60a5fa"/>
+    <rect class="seg" x="423.8" y="218" width="92.2" height="12" rx="3" fill="#ffbf8e"/>
+    <rect class="seg" x="519.9" y="218" width="46.1" height="12" rx="3" fill="#a78bfa"/>
+  <circle cx="47" cy="254" r="4" fill="#6beddc"/>
+    <text x="59" y="258" font-size="13" fill="#cbd5e1">维保 / 运管 Web</text>
+    <text x="284" y="258" text-anchor="end" font-size="12.5" font-weight="700" fill="#f1f5f9" class="mono">128 MR</text>
+    <circle cx="315" cy="254" r="4" fill="#60a5fa"/>
+    <text x="327" y="258" font-size="13" fill="#cbd5e1">人保 / 数字大屏</text>
+    <text x="552" y="258" text-anchor="end" font-size="12.5" font-weight="700" fill="#f1f5f9" class="mono">62 MR</text>
+    <circle cx="47" cy="282" r="4" fill="#ffbf8e"/>
+    <text x="59" y="286" font-size="13" fill="#cbd5e1">广告屏 / 小程序</text>
+    <text x="284" y="286" text-anchor="end" font-size="12.5" font-weight="700" fill="#f1f5f9" class="mono">48 MR</text>
+    <circle cx="315" cy="282" r="4" fill="#a78bfa"/>
+    <text x="327" y="286" font-size="13" fill="#cbd5e1">服务端接口 / 公共库</text>
+    <text x="552" y="286" text-anchor="end" font-size="12.5" font-weight="700" fill="#f1f5f9" class="mono">23 MR</text>
+  <text x="42" y="320" font-size="11.5" fill="#7d8fa8">累计交付 29 项核心需求 · 17 项缺陷闭环 · Codex &amp; Antigravity 驱动</text>
+
+  <!-- 第一行右：核心性能优化数据 -->
+  <rect x="612" y="148" width="568" height="190" rx="15" fill="#121a29" stroke="#23324a"/>
+  <text x="636" y="180" font-size="16" font-weight="700" fill="#f1f5f9">核心性能优化数据</text>
+  <text x="1156" y="180" text-anchor="end" font-size="12.5" fill="#ffbf8e">实测收益</text>
+  <text x="636" y="201" font-size="12" fill="#7d8fa8">真实线上与测试环境优化前后量化对比</text>
+  <text x="636" y="222" font-size="12.8" fill="#cbd5e1">长列表卡顿率</text>
+    <rect x="758" y="212" width="210" height="11" rx="5.5" fill="#1c2a40"/>
+    <rect class="bar b0" x="758" y="212" width="147.0" height="11" rx="5.5" fill="#6beddc"/>
+    <text x="980" y="222" font-size="12.5" font-weight="700" fill="#6beddc" class="mono">-70%</text>
+    <text x="1158" y="222" text-anchor="end" font-size="11.2" fill="#7d8fa8" class="mono">SWR + 虚拟列表</text>
+    <text x="636" y="251" font-size="12.8" fill="#cbd5e1">校园首页启动</text>
+    <rect x="758" y="241" width="210" height="11" rx="5.5" fill="#1c2a40"/>
+    <rect class="bar b1" x="758" y="241" width="121.8" height="11" rx="5.5" fill="#60a5fa"/>
+    <text x="980" y="251" font-size="12.5" font-weight="700" fill="#60a5fa" class="mono">-58%</text>
+    <text x="1158" y="251" text-anchor="end" font-size="11.2" fill="#7d8fa8" class="mono">3.6s → 1.5s</text>
+    <text x="636" y="280" font-size="12.8" fill="#cbd5e1">前端构建耗时</text>
+    <rect x="758" y="270" width="210" height="11" rx="5.5" fill="#1c2a40"/>
+    <rect class="bar b2" x="758" y="270" width="105.0" height="11" rx="5.5" fill="#ffbf8e"/>
+    <text x="980" y="280" font-size="12.5" font-weight="700" fill="#ffbf8e" class="mono">-50%</text>
+    <text x="1158" y="280" text-anchor="end" font-size="11.2" fill="#7d8fa8" class="mono">5.0m → 2.5m</text>
+    <text x="636" y="309" font-size="12.8" fill="#cbd5e1">小程序冷启动</text>
+    <rect x="758" y="299" width="210" height="11" rx="5.5" fill="#1c2a40"/>
+    <rect class="bar b3" x="758" y="299" width="69.3" height="11" rx="5.5" fill="#a78bfa"/>
+    <text x="980" y="309" font-size="12.5" font-weight="700" fill="#a78bfa" class="mono">-33%</text>
+    <text x="1158" y="309" text-anchor="end" font-size="11.2" fill="#7d8fa8" class="mono">1.8s → 1.2s</text>
+
+  <!-- 第二行左：技术写作知识图谱 -->
+  <rect x="20" y="358" width="568" height="196" rx="15" fill="#121a29" stroke="#23324a"/>
+  <text x="42" y="390" font-size="16" font-weight="700" fill="#f1f5f9">技术写作知识图谱</text>
+  <text x="566" y="390" text-anchor="end" font-size="12.5" fill="#60a5fa" class="mono">49 篇 · 1.8W+ 阅读</text>
+  <text x="42" y="408" font-size="11.5" fill="#7d8fa8">掘金原创专栏同步展示于 feifly.site/articles</text>
+  <text x="42" y="426" font-size="12.5" fill="#cbd5e1">工程化与工具</text>
+    <text x="278" y="426" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">12 篇</text>
+    <rect x="42" y="433" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b0" x="42" y="433" width="236.0" height="7" rx="3.5" fill="#60a5fa"/>
+    <text x="310" y="426" font-size="12.5" fill="#cbd5e1">框架实践</text>
+    <text x="546" y="426" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">10 篇</text>
+    <rect x="310" y="433" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b1" x="310" y="433" width="196.7" height="7" rx="3.5" fill="#6beddc"/>
+    <text x="42" y="460" font-size="12.5" fill="#cbd5e1">语言基础</text>
+    <text x="278" y="460" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">8 篇</text>
+    <rect x="42" y="467" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b2" x="42" y="467" width="157.3" height="7" rx="3.5" fill="#ffbf8e"/>
+    <text x="310" y="460" font-size="12.5" fill="#cbd5e1">跨端开发</text>
+    <text x="546" y="460" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">7 篇</text>
+    <rect x="310" y="467" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b3" x="310" y="467" width="137.7" height="7" rx="3.5" fill="#a78bfa"/>
+    <text x="42" y="494" font-size="12.5" fill="#cbd5e1">面试成长</text>
+    <text x="278" y="494" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">7 篇</text>
+    <rect x="42" y="501" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b0" x="42" y="501" width="137.7" height="7" rx="3.5" fill="#60a5fa"/>
+    <text x="310" y="494" font-size="12.5" fill="#cbd5e1">服务端与网络</text>
+    <text x="546" y="494" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">5 篇</text>
+    <rect x="310" y="501" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b1" x="310" y="501" width="98.3" height="7" rx="3.5" fill="#6beddc"/>
+  <text x="42" y="537" font-size="11.5" fill="#7d8fa8">6 大技术专题 · 154 次点赞 · 97 次收藏 · 9 项竞赛荣誉</text>
+
+  <!-- 第二行右：累计创作增长曲线 -->
+  <rect x="612" y="358" width="568" height="196" rx="15" fill="#121a29" stroke="#23324a"/>
+  <text x="636" y="390" font-size="16" font-weight="700" fill="#f1f5f9">累计创作增长曲线</text>
+  <text x="1156" y="390" text-anchor="end" font-size="12.5" fill="#6beddc" class="mono">2025.01 – 2026.07</text>
+  <text x="636" y="408" font-size="11.5" fill="#7d8fa8">19 个月持续沉淀技术笔记（按月累计发布篇数）</text>
+
+  <path d="M654,512 H1152" stroke="#21314a" stroke-width="1"/>
+  <text x="645" y="515" text-anchor="end" font-size="10.5" fill="#7d8fa8" class="mono">0</text>
+  <path d="M654,469 H1152" stroke="#21314a" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="645" y="472" text-anchor="end" font-size="10.5" fill="#7d8fa8" class="mono">25</text>
+  <path d="M654,426 H1152" stroke="#21314a" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="645" y="429" text-anchor="end" font-size="10.5" fill="#7d8fa8" class="mono">50</text>
+
+  <path class="area" d="M654.0,500.0 L692.3,493.1 L730.6,484.5 L768.9,472.4 L807.2,470.7 L845.5,469.0 L883.8,446.6 L922.2,444.9 L960.5,443.2 L998.8,441.5 L1037.1,434.6 L1075.4,431.2 L1113.7,429.4 L1152.0,427.7 L1152.0,512 L654.0,512 Z" fill="#6beddc" opacity="0.16"/>
+  <path class="trend" d="M654.0,500.0 L692.3,493.1 L730.6,484.5 L768.9,472.4 L807.2,470.7 L845.5,469.0 L883.8,446.6 L922.2,444.9 L960.5,443.2 L998.8,441.5 L1037.1,434.6 L1075.4,431.2 L1113.7,429.4 L1152.0,427.7" fill="none" stroke="#6beddc" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle class="enddot" cx="1152.0" cy="427.7" r="5" fill="#ffbf8e"/>
+  <text class="enddot" x="1144.0" y="418.7" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffbf8e">累计 49 篇</text>
+
+  <text x="654" y="532" text-anchor="start" font-size="10.5" fill="#7d8fa8" class="mono">2025/01</text>
+  <text x="884" y="532" text-anchor="middle" font-size="10.5" fill="#7d8fa8" class="mono">2025/10</text>
+  <text x="1152" y="532" text-anchor="end" font-size="10.5" fill="#7d8fa8" class="mono">2026/07</text>
+</svg>
