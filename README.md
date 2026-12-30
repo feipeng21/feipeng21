@@ -36,19 +36,13 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,vite,webpack,tailwind,threejs,html,css,vscode&perline=12&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,vite,webpack,tailwind,threejs,html,css,vscode&perline=12&theme=light" />
-  <img height="46" src="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,vite,webpack,tailwind,threejs,html,css,vscode&perline=12&theme=light" alt="前端与三维技术栈：TypeScript, JavaScript, React, Vue, Next.js, Vite, Webpack, Tailwind, Three.js, HTML, CSS, VS Code" />
-</picture>
+<p>
+  <img height="46" src="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,vite,tailwind,threejs,html,css,git,github,vscode&perline=13&theme=dark" alt="前端、三维与开发工具：TypeScript, JavaScript, React, Vue, Next.js, Vite, Tailwind, Three.js, HTML, CSS, Git, GitHub, VS Code" />
+</p>
 
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,py,fastapi,java,go,postgres,mysql,redis,docker,linux,nginx&perline=12&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,py,fastapi,java,go,postgres,mysql,redis,docker,linux,nginx&perline=12&theme=light" />
-  <img height="46" src="https://skillicons.dev/icons?i=nodejs,nestjs,py,fastapi,java,go,postgres,mysql,redis,docker,linux,nginx&perline=12&theme=light" alt="服务端与运维技术栈：Node.js, NestJS, Python, FastAPI, Java, Go, PostgreSQL, MySQL, Redis, Docker, Linux, Nginx" />
-</picture>
+<p>
+  <img height="46" src="https://skillicons.dev/icons?i=nodejs,nestjs,py,fastapi,java,go,postgres,mysql,redis,docker,linux,nginx,bash&perline=13&theme=dark" alt="服务端、数据库与运维部署：Node.js, NestJS, Python, FastAPI, Java, Go, PostgreSQL, MySQL, Redis, Docker, Linux, Nginx, Bash" />
+</p>
 
 <p>
   <code>Codex</code> · <code>Antigravity</code> · <code>Claude Code</code> · <code>MCP</code> · <code>Agent Skills</code> · <code>LangChain / RAG</code> · <code>微信小程序</code> · <code>React Native</code> · <code>AntV / ECharts</code>
