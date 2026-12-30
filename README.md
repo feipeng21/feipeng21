@@ -34,18 +34,34 @@
 
 ### 🛠️ 常用技术栈
 
-| 领域 | 技术与工具 |
-| :--- | :--- |
-| **前端与三维可视化** | <img height="32" src="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,vite,tailwind,threejs&theme=dark" alt="TypeScript, JavaScript, React, Vue, Next.js, Vite, Tailwind, Three.js" /> |
-| **服务端与数据存储** | <img height="32" src="https://skillicons.dev/icons?i=nodejs,nestjs,py,fastapi,java,go,postgres,mysql,redis&theme=dark" alt="Node.js, NestJS, Python, FastAPI, Java, Go, PostgreSQL, MySQL, Redis" /> |
-| **工程化与运维部署** | <img height="32" src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,nginx,bash&theme=dark" alt="Git, GitHub, VS Code, Docker, Linux, Nginx, Bash" /> |
-| **AI 工程化与跨端** | `Codex` · `Antigravity` · `Claude Code` · `MCP` · `Agent Skills` · `LangChain / RAG` · `微信小程序` · `React Native` · `AntV / ECharts` |
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,vite,webpack,tailwind,threejs,html,css,vscode&perline=12&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,vite,webpack,tailwind,threejs,html,css,vscode&perline=12&theme=light" />
+  <img height="46" src="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,vite,webpack,tailwind,threejs,html,css,vscode&perline=12&theme=light" alt="前端与三维技术栈：TypeScript, JavaScript, React, Vue, Next.js, Vite, Webpack, Tailwind, Three.js, HTML, CSS, VS Code" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,py,fastapi,java,go,postgres,mysql,redis,docker,linux,nginx&perline=12&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,py,fastapi,java,go,postgres,mysql,redis,docker,linux,nginx&perline=12&theme=light" />
+  <img height="46" src="https://skillicons.dev/icons?i=nodejs,nestjs,py,fastapi,java,go,postgres,mysql,redis,docker,linux,nginx&perline=12&theme=light" alt="服务端与运维技术栈：Node.js, NestJS, Python, FastAPI, Java, Go, PostgreSQL, MySQL, Redis, Docker, Linux, Nginx" />
+</picture>
+
+<p>
+  <code>Codex</code> · <code>Antigravity</code> · <code>Claude Code</code> · <code>MCP</code> · <code>Agent Skills</code> · <code>LangChain / RAG</code> · <code>微信小程序</code> · <code>React Native</code> · <code>AntV / ECharts</code>
+</p>
+
+</div>
 
 ### 📖 精选技术笔记与开源探索
 
 - 🛶 [**个人 3D 交互主页（feifly.site）**](https://feifly.site/) — Three.js 实景山湖游览、极简在线简历与技术专栏聚合
 - 🔥 [**手势操控 Three.js！效果炸裂！**](https://juejin.cn/post/7577690150092750888) · [**Electrobun 轻量跨端入门指南**](https://juejin.cn/post/7614458063534063670) · [**主流跨端框架全景对比**](https://juejin.cn/post/7559229528632672308)
 - 📘 [**Node.js 从入门到上线实战指南**](https://juejin.cn/post/7624757644268142619) · [**TypeScript 工具类型高阶扩展**](https://juejin.cn/post/7619552802596634675) · [**查看全部 49 篇技术文章 ↗**](https://feifly.site/articles)
+- 🔭 **开源灵感来源**：[**mrdoob/three.js**](https://github.com/mrdoob/three.js) · [**microsoft/playwright**](https://github.com/microsoft/playwright) · [**langgenius/dify**](https://github.com/langgenius/dify) · [**colinhacks/zod**](https://github.com/colinhacks/zod)
 
 ---
 
