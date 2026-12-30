@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="588" viewBox="0 0 1200 588" role="img" aria-label="彭飞技术栈与能力看板：核心编程语言分布、全栈技术能力矩阵、49 篇技术文章知识图谱与累计创作增长曲线">
+  <style>
+    text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .mono { font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace; }
+    .pop, .seg, .bar, .trend, .area, .enddot {
+      animation-duration: 11s;
+      animation-iteration-count: infinite;
+      animation-fill-mode: both;
+      animation-timing-function: cubic-bezier(.22,1,.36,1);
+    }
+    .pop { transform-box: fill-box; transform-origin: center; }
+    .seg, .bar { transform-box: fill-box; transform-origin: left; animation-name: growBar; }
+    .trend { stroke-dasharray: 508.5; animation-name: drawLine; animation-timing-function: ease-out; }
+    .area { animation-name: fadeArea; }
+    .enddot { animation-name: fadeDot; }
+    .p0 { animation-name: pop0; }
+    .p1 { animation-name: pop1; }
+    .p2 { animation-name: pop2; }
+    .p3 { animation-name: pop3; }
+    .p4 { animation-name: pop4; }
+    .p5 { animation-name: pop5; }
+    .b1 { animation-delay: .12s; }
+    .b2 { animation-delay: .24s; }
+    .b3 { animation-delay: .36s; }
+    @keyframes pop0 { 0%,3%{opacity:0;transform:translateY(8px) scale(.9)} 11%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop1 { 0%,5%{opacity:0;transform:translateY(8px) scale(.9)} 13%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop2 { 0%,7%{opacity:0;transform:translateY(8px) scale(.9)} 15%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop3 { 0%,9%{opacity:0;transform:translateY(8px) scale(.9)} 17%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop4 { 0%,11%{opacity:0;transform:translateY(8px) scale(.9)} 19%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop5 { 0%,13%{opacity:0;transform:translateY(8px) scale(.9)} 21%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes growBar { 0%,12%{transform:scaleX(0);opacity:1} 26%,94%{transform:scaleX(1);opacity:1} 100%{transform:scaleX(1);opacity:0} }
+    @keyframes drawLine { 0%,18%{stroke-dashoffset:508.5;opacity:1} 38%,94%{stroke-dashoffset:0;opacity:1} 100%{stroke-dashoffset:0;opacity:0} }
+    @keyframes fadeArea { 0%,20%{opacity:0} 38%,94%{opacity:0.16} 100%{opacity:0} }
+    @keyframes fadeDot { 0%,35%{opacity:0} 40%,94%{opacity:1} 100%{opacity:0} }
+    @media (prefers-reduced-motion: reduce) {
+      .pop, .seg, .bar, .trend, .area, .enddot { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+      .area { opacity: 0.16 !important; }
+    }
+  </style>
+
+  <rect width="1200" height="588" rx="18" fill="#0d1117"/>
+
+  <!-- 顶部开发者身份 -->
+  <text x="20" y="38" font-size="25" font-weight="800" fill="#f1f5f9">彭飞 · AI 全栈工程师</text>
+  <text x="1180" y="34" text-anchor="end" font-size="13.5" font-weight="600" fill="#6beddc" class="mono">访问主页 feifly.site ↗</text>
+  <text x="20" y="68" font-size="14" fill="#cbd5e1">计算机科学与技术本科在读 · 专注大前端架构、多端跨平台、三维可视化与 AI 辅助工程化研发</text>
+
+  <!-- 错峰弹入核心技能胶囊 -->
+  <g class="pop p0">
+      <rect x="20" y="94" width="132" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="27" y="100" width="30" height="20" rx="5" fill="#3178c6"/>
+      <text x="42" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">TS</text>
+      <text x="65" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">TypeScript</text>
+    </g>
+    <g class="pop p1">
+      <rect x="164" y="94" width="138" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="171" y="100" width="30" height="20" rx="5" fill="#0ea5e9"/>
+      <text x="186" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">前端</text>
+      <text x="209" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">React · Vue</text>
+    </g>
+    <g class="pop p2">
+      <rect x="314" y="94" width="118" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="321" y="100" width="30" height="20" rx="5" fill="#14b8a6"/>
+      <text x="336" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">3D</text>
+      <text x="359" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">Three.js</text>
+    </g>
+    <g class="pop p3">
+      <rect x="444" y="94" width="196" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="451" y="100" width="30" height="20" rx="5" fill="#6366f1"/>
+      <text x="466" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">AI</text>
+      <text x="489" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">Codex · Antigravity</text>
+    </g>
+    <g class="pop p4">
+      <rect x="652" y="94" width="184" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="659" y="100" width="30" height="20" rx="5" fill="#d97706"/>
+      <text x="674" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">工具</text>
+      <text x="697" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">MCP · 自定义 Skill</text>
+    </g>
+    <g class="pop p5">
+      <rect x="848" y="94" width="176" height="32" rx="9" fill="#162235" stroke="#273a57"/>
+      <rect x="855" y="100" width="30" height="20" rx="5" fill="#10b981"/>
+      <text x="870" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">全栈</text>
+      <text x="893" y="114.5" font-size="12.5" font-weight="600" fill="#f1f5f9">Node · Python · Go</text>
+    </g>
+
+  <!-- 第一行左：核心编程语言分布 -->
+  <rect x="20" y="148" width="568" height="206" rx="15" fill="#121a29" stroke="#23324a"/>
+  <text x="42" y="180" font-size="16" font-weight="700" fill="#f1f5f9">核心编程语言分布</text>
+  <text x="566" y="180" text-anchor="end" font-size="12.5" fill="#6beddc">TypeScript 主栈</text>
+  <text x="42" y="201" font-size="12" fill="#7d8fa8">日常全栈开发、多端业务与 AI 自动化脚本语言占比</text>
+  <rect class="seg" x="42.0" y="218" width="212.7" height="12" rx="3" fill="#60a5fa"/>
+    <rect class="seg" x="258.2" y="218" width="111.4" height="12" rx="3" fill="#ffbf8e"/>
+    <rect class="seg" x="373.2" y="218" width="70.9" height="12" rx="3" fill="#6beddc"/>
+    <rect class="seg" x="447.6" y="218" width="50.7" height="12" rx="3" fill="#a78bfa"/>
+    <rect class="seg" x="501.7" y="218" width="35.5" height="12" rx="3" fill="#34d399"/>
+    <rect class="seg" x="540.7" y="218" width="25.3" height="12" rx="3" fill="#f472b6"/>
+  <circle cx="47" cy="256" r="4" fill="#60a5fa"/>
+    <text x="58" y="260" font-size="12.8" fill="#cbd5e1">TypeScript</text>
+    <text x="200" y="260" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">42%</text>
+    <circle cx="225" cy="256" r="4" fill="#ffbf8e"/>
+    <text x="236" y="260" font-size="12.8" fill="#cbd5e1">JavaScript</text>
+    <text x="378" y="260" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">22%</text>
+    <circle cx="403" cy="256" r="4" fill="#6beddc"/>
+    <text x="414" y="260" font-size="12.8" fill="#cbd5e1">Python</text>
+    <text x="556" y="260" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">14%</text>
+    <circle cx="47" cy="286" r="4" fill="#a78bfa"/>
+    <text x="58" y="290" font-size="12.8" fill="#cbd5e1">CSS / GLSL</text>
+    <text x="200" y="290" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">10%</text>
+    <circle cx="225" cy="286" r="4" fill="#34d399"/>
+    <text x="236" y="290" font-size="12.8" fill="#cbd5e1">Java / Go</text>
+    <text x="378" y="290" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">7%</text>
+    <circle cx="403" cy="286" r="4" fill="#f472b6"/>
+    <text x="414" y="290" font-size="12.8" fill="#cbd5e1">Shell / SQL</text>
+    <text x="556" y="290" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">5%</text>
+  <text x="42" y="334" font-size="11.5" fill="#7d8fa8">强类型工程为主 · 兼顾 Web / 跨端 / 服务端接口与自动化脚本</text>
+
+  <!-- 第一行右：全栈技术能力矩阵 -->
+  <rect x="612" y="148" width="568" height="206" rx="15" fill="#121a29" stroke="#23324a"/>
+  <text x="636" y="180" font-size="16" font-weight="700" fill="#f1f5f9">全栈技术能力矩阵</text>
+  <text x="1158" y="180" text-anchor="end" font-size="12.5" fill="#ffbf8e">5 大核心方向</text>
+  <text x="636" y="201" font-size="12" fill="#7d8fa8">从界面交互、多端交付到 AI Agent 工具链与云端部署</text>
+  <text x="636" y="221" font-size="12.5" fill="#f1f5f9" font-weight="600">大前端框架</text>
+    <rect x="738" y="212" width="178" height="9.5" rx="4.75" fill="#1c2a40"/>
+    <rect class="bar b0" x="738" y="212" width="163.8" height="9.5" rx="4.75" fill="#60a5fa"/>
+    <text x="1158" y="221" text-anchor="end" font-size="10.8" fill="#7d8fa8" class="mono">React · Vue 3 · Next.js · Vite</text>
+    <text x="636" y="246.5" font-size="12.5" fill="#f1f5f9" font-weight="600">AI 研发工作流</text>
+    <rect x="738" y="237.5" width="178" height="9.5" rx="4.75" fill="#1c2a40"/>
+    <rect class="bar b1" x="738" y="237.5" width="160.2" height="9.5" rx="4.75" fill="#a78bfa"/>
+    <text x="1158" y="246.5" text-anchor="end" font-size="10.8" fill="#7d8fa8" class="mono">Codex · Antigravity · MCP · Skill</text>
+    <text x="636" y="272" font-size="12.5" fill="#f1f5f9" font-weight="600">多端与跨平台</text>
+    <rect x="738" y="263" width="178" height="9.5" rx="4.75" fill="#1c2a40"/>
+    <rect class="bar b2" x="738" y="263" width="153.1" height="9.5" rx="4.75" fill="#6beddc"/>
+    <text x="1158" y="272" text-anchor="end" font-size="10.8" fill="#7d8fa8" class="mono">微信小程序 · React Native · H5</text>
+    <text x="636" y="297.5" font-size="12.5" fill="#f1f5f9" font-weight="600">可视化与三维</text>
+    <rect x="738" y="288.5" width="178" height="9.5" rx="4.75" fill="#1c2a40"/>
+    <rect class="bar b3" x="738" y="288.5" width="146.0" height="9.5" rx="4.75" fill="#ffbf8e"/>
+    <text x="1158" y="297.5" text-anchor="end" font-size="10.8" fill="#7d8fa8" class="mono">Three.js · WebGL · ECharts · AntV</text>
+    <text x="636" y="323" font-size="12.5" fill="#f1f5f9" font-weight="600">服务端与部署</text>
+    <rect x="738" y="314" width="178" height="9.5" rx="4.75" fill="#1c2a40"/>
+    <rect class="bar b0" x="738" y="314" width="138.8" height="9.5" rx="4.75" fill="#34d399"/>
+    <text x="1158" y="323" text-anchor="end" font-size="10.8" fill="#7d8fa8" class="mono">Node · FastAPI · Docker · Nginx</text>
+
+  <!-- 第二行左：技术写作知识图谱 -->
+  <rect x="20" y="374" width="568" height="196" rx="15" fill="#121a29" stroke="#23324a"/>
+  <text x="42" y="406" font-size="16" font-weight="700" fill="#f1f5f9">技术写作知识图谱</text>
+  <text x="566" y="406" text-anchor="end" font-size="12.5" fill="#60a5fa" class="mono">49 篇 · 1.8W+ 阅读</text>
+  <text x="42" y="424" font-size="11.5" fill="#7d8fa8">掘金原创专栏同步展示于 feifly.site/articles</text>
+  <text x="42" y="442" font-size="12.5" fill="#cbd5e1">工程化与工具</text>
+    <text x="278" y="442" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">12 篇</text>
+    <rect x="42" y="449" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b0" x="42" y="449" width="236.0" height="7" rx="3.5" fill="#60a5fa"/>
+    <text x="310" y="442" font-size="12.5" fill="#cbd5e1">框架实践</text>
+    <text x="546" y="442" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">10 篇</text>
+    <rect x="310" y="449" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b1" x="310" y="449" width="196.7" height="7" rx="3.5" fill="#6beddc"/>
+    <text x="42" y="476" font-size="12.5" fill="#cbd5e1">语言基础</text>
+    <text x="278" y="476" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">8 篇</text>
+    <rect x="42" y="483" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b2" x="42" y="483" width="157.3" height="7" rx="3.5" fill="#ffbf8e"/>
+    <text x="310" y="476" font-size="12.5" fill="#cbd5e1">跨端开发</text>
+    <text x="546" y="476" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">7 篇</text>
+    <rect x="310" y="483" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b3" x="310" y="483" width="137.7" height="7" rx="3.5" fill="#a78bfa"/>
+    <text x="42" y="510" font-size="12.5" fill="#cbd5e1">面试成长</text>
+    <text x="278" y="510" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">7 篇</text>
+    <rect x="42" y="517" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b0" x="42" y="517" width="137.7" height="7" rx="3.5" fill="#60a5fa"/>
+    <text x="310" y="510" font-size="12.5" fill="#cbd5e1">服务端与网络</text>
+    <text x="546" y="510" text-anchor="end" font-size="12" font-weight="700" fill="#f1f5f9" class="mono">5 篇</text>
+    <rect x="310" y="517" width="236" height="7" rx="3.5" fill="#1c2a40"/>
+    <rect class="bar b1" x="310" y="517" width="98.3" height="7" rx="3.5" fill="#6beddc"/>
+  <text x="42" y="553" font-size="11.5" fill="#7d8fa8">覆盖工程化、主流框架、语言底层、跨端与服务端网络 6 大专题</text>
+
+  <!-- 第二行右：累计创作增长曲线 -->
+  <rect x="612" y="374" width="568" height="196" rx="15" fill="#121a29" stroke="#23324a"/>
+  <text x="636" y="406" font-size="16" font-weight="700" fill="#f1f5f9">累计创作增长曲线</text>
+  <text x="1156" y="406" text-anchor="end" font-size="12.5" fill="#6beddc" class="mono">2025.01 – 2026.07</text>
+  <text x="636" y="424" font-size="11.5" fill="#7d8fa8">持续输出与沉淀技术笔记（按月累计发布篇数）</text>
+
+  <path d="M654,528 H1152" stroke="#21314a" stroke-width="1"/>
+  <text x="645" y="531" text-anchor="end" font-size="10.5" fill="#7d8fa8" class="mono">0</text>
+  <path d="M654,485 H1152" stroke="#21314a" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="645" y="488" text-anchor="end" font-size="10.5" fill="#7d8fa8" class="mono">25</text>
+  <path d="M654,442 H1152" stroke="#21314a" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="645" y="445" text-anchor="end" font-size="10.5" fill="#7d8fa8" class="mono">50</text>
+
+  <path class="area" d="M654.0,516.0 L692.3,509.1 L730.6,500.5 L768.9,488.4 L807.2,486.7 L845.5,485.0 L883.8,462.6 L922.2,460.9 L960.5,459.2 L998.8,457.5 L1037.1,450.6 L1075.4,447.2 L1113.7,445.4 L1152.0,443.7 L1152.0,528 L654.0,528 Z" fill="#6beddc" opacity="0.16"/>
+  <path class="trend" d="M654.0,516.0 L692.3,509.1 L730.6,500.5 L768.9,488.4 L807.2,486.7 L845.5,485.0 L883.8,462.6 L922.2,460.9 L960.5,459.2 L998.8,457.5 L1037.1,450.6 L1075.4,447.2 L1113.7,445.4 L1152.0,443.7" fill="none" stroke="#6beddc" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle class="enddot" cx="1152.0" cy="443.7" r="5" fill="#ffbf8e"/>
+  <text class="enddot" x="1144.0" y="434.7" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffbf8e">累计 49 篇</text>
+
+  <text x="654" y="548" text-anchor="start" font-size="10.5" fill="#7d8fa8" class="mono">2025/01</text>
+  <text x="884" y="548" text-anchor="middle" font-size="10.5" fill="#7d8fa8" class="mono">2025/10</text>
+  <text x="1152" y="548" text-anchor="end" font-size="10.5" fill="#7d8fa8" class="mono">2026/07</text>
+</svg>
