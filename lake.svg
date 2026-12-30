@@ -7,12 +7,38 @@
   <clipPath id="frame"><rect width="1200" height="360" rx="20"/></clipPath>
   <path id="pine" d="M0 -94l-7 29 4 -2 -9 22 6 -3 -11 24 8 -5 -13 26 20 -5v12h4V-8l20 5 -13 -26 8 5 -11 -24 6 3 -9 -22 4 2Z"/>
   <path id="gull" d="M-14 0Q-6 -3 0 4Q5 -4 14 -5Q6 -5 0 1Q-8 -6 -14 0" fill="#172942"/>
+  <clipPath id="type-window">
+    <rect class="typing" x="112" y="235" width="361" height="46"/>
+  </clipPath>
+  <linearGradient id="trail" x1="1" y1="0" x2="0" y2="1">
+    <stop stop-color="#fff7d9" stop-opacity="0"/><stop offset="1" stop-color="#fff7d9"/>
+  </linearGradient>
   <style>
     @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(11px,-2px)}}
     @keyframes shimmer{0%,100%{opacity:.42;transform:translateX(0)}50%{opacity:.93;transform:translateX(-6px)}}
     @keyframes row{0%,100%{transform:rotate(-12deg)}53%{transform:rotate(19deg)}}
     @keyframes flight{0%,100%{transform:translate(0,0)}50%{transform:translate(-46px,8px)}}
+    .meteor,.caret{opacity:0}
+    @keyframes dawn{from{transform:translateY(82px);opacity:.35}to{transform:translateY(0);opacity:1}}
+    @keyframes uncover{from{opacity:.78}to{opacity:0}}
+    @keyframes enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes streak{
+      0%{opacity:0;transform:translate(0,0)}
+      28%{opacity:1}
+      100%{opacity:0;transform:translate(-215px,86px)}
+    }
+    /* 19 monospaced cells at 19px each. Clip and cursor travel together. */
+    @keyframes type{from{transform:translateX(-361px)}to{transform:translateX(0)}}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
     @media(prefers-reduced-motion:no-preference){
+      .sunrise{animation:dawn 1.55s cubic-bezier(.2,.7,.25,1) both}
+      .twilight{animation:uncover 1.45s ease-out both}
+      .meteor{animation:streak 1s .24s ease-out both}
+      .label{animation:enter .55s .12s ease-out both}
+      .name{animation:enter .72s .32s cubic-bezier(.16,1,.3,1) both}
+      .prompt{animation:enter .3s .82s ease-out both}
+      .typing{animation:type 1.52s 1s steps(19,end) both}
+      .caret{animation:type 1.52s 1s steps(19,end) both,blink 1s steps(1,end) infinite}
       .boat{animation:drift 6s ease-in-out infinite}
       .oar{animation:row 3s ease-in-out infinite}
       .light{animation:shimmer 4.5s ease-in-out infinite}
@@ -23,9 +49,12 @@
 <g clip-path="url(#frame)">
 <path fill="url(#sky)" d="M0 0h1200v260H0z"/>
 <g fill="#fff4d6"><circle cx="356" cy="58" r="1.1" opacity="0.51"/><circle cx="423" cy="36" r="1.1" opacity="0.59"/><circle cx="1041" cy="73" r="1.1" opacity="0.60"/><circle cx="5" cy="50" r="1.1" opacity="0.36"/><circle cx="720" cy="92" r="1.5" opacity="0.89"/><circle cx="401" cy="46" r="1.5" opacity="0.50"/><circle cx="392" cy="25" r="1.0" opacity="0.39"/><circle cx="948" cy="59" r="0.5" opacity="0.35"/><circle cx="777" cy="131" r="1.5" opacity="0.60"/><circle cx="282" cy="55" r="0.6" opacity="0.50"/><circle cx="595" cy="117" r="1.4" opacity="0.65"/><circle cx="355" cy="3" r="0.5" opacity="0.32"/><circle cx="914" cy="102" r="0.6" opacity="0.40"/><circle cx="923" cy="52" r="1.2" opacity="0.73"/><circle cx="1182" cy="74" r="1.2" opacity="0.29"/><circle cx="114" cy="1" r="0.5" opacity="0.68"/><circle cx="129" cy="130" r="1.1" opacity="0.60"/><circle cx="1064" cy="105" r="0.5" opacity="0.36"/><circle cx="340" cy="12" r="1.3" opacity="0.36"/><circle cx="634" cy="95" r="0.6" opacity="0.26"/><circle cx="912" cy="111" r="0.5" opacity="0.58"/><circle cx="1001" cy="61" r="1.3" opacity="0.56"/><circle cx="978" cy="6" r="1.3" opacity="0.74"/><circle cx="920" cy="98" r="0.7" opacity="0.71"/><circle cx="913" cy="91" r="1.2" opacity="0.40"/><circle cx="265" cy="62" r="1.1" opacity="0.55"/><circle cx="8" cy="65" r="0.8" opacity="0.34"/><circle cx="1045" cy="105" r="0.7" opacity="0.42"/><circle cx="224" cy="103" r="1.0" opacity="0.37"/><circle cx="92" cy="114" r="1.1" opacity="0.58"/><circle cx="418" cy="107" r="1.3" opacity="0.88"/><circle cx="1028" cy="61" r="0.5" opacity="0.35"/><circle cx="248" cy="12" r="0.9" opacity="0.48"/><circle cx="1102" cy="63" r="1.3" opacity="0.80"/><circle cx="548" cy="69" r="1.5" opacity="0.73"/><circle cx="908" cy="9" r="1.0" opacity="0.75"/><circle cx="179" cy="23" r="1.3" opacity="0.70"/><circle cx="972" cy="109" r="1.3" opacity="0.71"/><circle cx="162" cy="17" r="0.8" opacity="0.79"/><circle cx="818" cy="64" r="1.2" opacity="0.66"/><circle cx="673" cy="122" r="0.6" opacity="0.47"/><circle cx="510" cy="106" r="1.0" opacity="0.87"/><circle cx="527" cy="117" r="1.5" opacity="0.48"/><circle cx="1062" cy="116" r="1.5" opacity="0.22"/><circle cx="326" cy="45" r="1.4" opacity="0.30"/><circle cx="133" cy="75" r="1.0" opacity="0.23"/><circle cx="886" cy="75" r="1.2" opacity="0.77"/><circle cx="988" cy="76" r="1.2" opacity="0.25"/><circle cx="545" cy="67" r="0.9" opacity="0.61"/><circle cx="1141" cy="46" r="0.9" opacity="0.61"/><circle cx="934" cy="55" r="0.6" opacity="0.89"/><circle cx="265" cy="119" r="1.1" opacity="0.30"/><circle cx="830" cy="31" r="0.6" opacity="0.56"/><circle cx="989" cy="32" r="0.6" opacity="0.57"/><circle cx="888" cy="111" r="1.4" opacity="0.66"/><circle cx="156" cy="123" r="0.5" opacity="0.28"/><circle cx="40" cy="131" r="1.3" opacity="0.32"/><circle cx="567" cy="3" r="1.0" opacity="0.59"/><circle cx="372" cy="31" r="0.6" opacity="0.68"/><circle cx="1194" cy="44" r="0.8" opacity="0.74"/><circle cx="77" cy="77" r="0.6" opacity="0.65"/><circle cx="671" cy="131" r="1.1" opacity="0.42"/><circle cx="882" cy="116" r="0.8" opacity="0.51"/><circle cx="857" cy="26" r="1.2" opacity="0.20"/><circle cx="1153" cy="16" r="0.7" opacity="0.27"/></g>
+<g class="sunrise">
 <circle cx="868" cy="159" r="225" fill="url(#glow)"/>
 <circle cx="868" cy="159" r="64" fill="#ffddaa" opacity=".13"/>
 <circle cx="868" cy="159" r="50" fill="#ffe4b4"/>
+</g>
+<path class="meteor" d="M856 -37L748 8l-4 -1Z" fill="url(#trail)"/>
 <path fill="#786e88" d="M0 186L447 70l100 83 39 -23 58 39 106 -75 47 51 25 5 40 40 67 -50 34 14 54 -45 75 39 108 -93v200H0Z"/>
 <path fill="#ffcfb0" opacity=".8" d="M675 147l75 -53 47 51 -32 -24 6 15 -23 -24 -30 24 14 -18Z M900 162l29 -22 34 14 -30 -7 5 10 -12 -8Z"/>
 <path fill="#455977" d="M0 115L465 64l64 53 27 -4 52 43 68 -14 45 29 55 -6 94 54 96 -41 32 7 100 -75 16 5 86 -59v204H0Z"/>
@@ -51,10 +80,17 @@
 <g transform="translate(15 -14)"><g class="oar"><path d="M6 -10l-20 36" stroke="#13263c" stroke-width="3"/><path d="M-10 16l-11 11 5 3 9 -13Z" fill="#122439"/></g></g>
 <path d="M-88 8h53m-5 6h90m-66 5h30" stroke="#bce7eb" opacity=".6"/>
 </g></g>
+<rect class="twilight" width="1200" height="360" fill="#071832" opacity="0"/>
 <path fill="url(#shade)" d="M0 0h1200v360H0z"/>
 <g font-family="Arial,Helvetica,sans-serif">
+<g class="label">
 <path d="M72 85h37" stroke="#6beddc" stroke-width="4"/>
 <text x="125" y="92" fill="#a5f4e6" font-weight="bold" letter-spacing="4" font-size="19">FULL-STACK DEVELOPER</text>
-<text x="65" y="203" fill="#fff" font-weight="bold" font-size="112" letter-spacing="-5">Pengfei<tspan fill="#6beddc">.</tspan></text>
-<text x="73" y="263" fill="#def1fd" font-size="26" letter-spacing="1">Web　 /　 3D　 /　 AI Tools</text>
+</g>
+<text class="name" x="65" y="203" fill="#fff" font-weight="bold" font-size="112" letter-spacing="-5">Pengfei<tspan fill="#6beddc">.</tspan></text>
+<g class="prompt">
+  <path d="M76 244l13 12-13 12" fill="none" stroke="#6beddc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="112" y="266" fill="#def1fd" font-family="Consolas,Menlo,monospace" font-size="32" textLength="361" lengthAdjust="spacingAndGlyphs" clip-path="url(#type-window)">Web / 3D / AI Tools</text>
+  <rect class="caret" x="474" y="239" width="4" height="35" rx="2" fill="#6beddc"/>
+</g>
 </g></g></svg>
