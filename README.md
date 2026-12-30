@@ -1,7 +1,7 @@
 <div align="center">
 
-<a href="https://feifly.site/" target="_blank" title="点击进入彭飞的 3D 山湖划船作品集 · feifly.site">
-  <img src="./assets/lake-hero-v3.svg" width="100%" alt="彭飞 · AI 全栈工程师，点击进入 3D 山湖划船作品集" />
+<a href="https://feifly.site/" target="_blank" title="点击进入彭飞个人网站 · feifly.site">
+  <img src="./assets/lake-hero-v4.svg" width="100%" alt="彭飞 · AI 全栈工程师，点击进入个人网站" />
 </a>
 
 <p>
