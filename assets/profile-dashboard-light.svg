@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="572" viewBox="0 0 1200 572" role="img" aria-label="Pengfei engineering analytics dashboard: 261 MRs across 8 repos, quantified performance wins, 49 Juejin articles topic map and cumulative writing growth curve">
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; }
+    .mono { font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace; }
+    .pop, .seg, .bar, .trend, .area, .enddot {
+      animation-duration: 11s;
+      animation-iteration-count: infinite;
+      animation-fill-mode: both;
+      animation-timing-function: cubic-bezier(.22,1,.36,1);
+    }
+    .pop { transform-box: fill-box; transform-origin: center; }
+    .seg, .bar { transform-box: fill-box; transform-origin: left; animation-name: growBar; }
+    .trend { stroke-dasharray: 508.5; animation-name: drawLine; animation-timing-function: ease-out; }
+    .area { animation-name: fadeArea; }
+    .enddot { animation-name: fadeDot; }
+    .p0 { animation-name: pop0; }
+    .p1 { animation-name: pop1; }
+    .p2 { animation-name: pop2; }
+    .p3 { animation-name: pop3; }
+    .p4 { animation-name: pop4; }
+    .p5 { animation-name: pop5; }
+    .b1 { animation-delay: .12s; }
+    .b2 { animation-delay: .24s; }
+    .b3 { animation-delay: .36s; }
+    @keyframes pop0 { 0%,3%{opacity:0;transform:translateY(8px) scale(.9)} 11%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop1 { 0%,5%{opacity:0;transform:translateY(8px) scale(.9)} 13%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop2 { 0%,7%{opacity:0;transform:translateY(8px) scale(.9)} 15%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop3 { 0%,9%{opacity:0;transform:translateY(8px) scale(.9)} 17%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop4 { 0%,11%{opacity:0;transform:translateY(8px) scale(.9)} 19%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes pop5 { 0%,13%{opacity:0;transform:translateY(8px) scale(.9)} 21%,94%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0} }
+    @keyframes growBar { 0%,12%{transform:scaleX(0);opacity:1} 26%,94%{transform:scaleX(1);opacity:1} 100%{transform:scaleX(1);opacity:0} }
+    @keyframes drawLine { 0%,18%{stroke-dashoffset:508.5;opacity:1} 38%,94%{stroke-dashoffset:0;opacity:1} 100%{stroke-dashoffset:0;opacity:0} }
+    @keyframes fadeArea { 0%,20%{opacity:0} 38%,94%{opacity:0.13} 100%{opacity:0} }
+    @keyframes fadeDot { 0%,35%{opacity:0} 40%,94%{opacity:1} 100%{opacity:0} }
+    @media (prefers-reduced-motion: reduce) {
+      .pop, .seg, .bar, .trend, .area, .enddot { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+      .area { opacity: 0.13 !important; }
+    }
+  </style>
+
+  <rect width="1200" height="572" rx="18" fill="#ffffff"/>
+
+  <!-- Top Editorial Identity Strip -->
+  <text x="20" y="38" font-size="25" font-weight="800" fill="#0f172a">彭飞 · Pengfei</text>
+  <text x="1180" y="34" text-anchor="end" font-size="13.5" font-weight="600" fill="#2563eb" class="mono">feifly.site ↗</text>
+  <text x="20" y="68" font-size="14" fill="#334155">CQUPT Yitong · Computer Science (2023–2027)  ·  <tspan font-weight="700" fill="#0f172a">LiXin Intelligent</tspan> <tspan fill="#64748b">(Full-Stack Intern)</tspan>  ·  ex-MiniEye (L4)  ·  ex-LiLing (AI Fintech)</text>
+
+  <!-- Animated Skill Pills -->
+  <g class="pop p0">
+      <rect x="20" y="94" width="132" height="32" rx="9" fill="#f1f5f9" stroke="#dbe4f0"/>
+      <rect x="27" y="100" width="26" height="20" rx="5" fill="#3178c6"/>
+      <text x="40" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" class="mono">TS</text>
+      <text x="61" y="114.5" font-size="12.5" font-weight="600" fill="#0f172a">TypeScript</text>
+    </g>
+    <g class="pop p1">
+      <rect x="164" y="94" width="134" height="32" rx="9" fill="#f1f5f9" stroke="#dbe4f0"/>
+      <rect x="171" y="100" width="26" height="20" rx="5" fill="#0ea5e9"/>
+      <text x="184" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" class="mono">R/V</text>
+      <text x="205" y="114.5" font-size="12.5" font-weight="600" fill="#0f172a">React · Vue</text>
+    </g>
+    <g class="pop p2">
+      <rect x="310" y="94" width="118" height="32" rx="9" fill="#f1f5f9" stroke="#dbe4f0"/>
+      <rect x="317" y="100" width="26" height="20" rx="5" fill="#14b8a6"/>
+      <text x="330" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" class="mono">3D</text>
+      <text x="351" y="114.5" font-size="12.5" font-weight="600" fill="#0f172a">Three.js</text>
+    </g>
+    <g class="pop p3">
+      <rect x="440" y="94" width="196" height="32" rx="9" fill="#f1f5f9" stroke="#dbe4f0"/>
+      <rect x="447" y="100" width="26" height="20" rx="5" fill="#6366f1"/>
+      <text x="460" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" class="mono">AI</text>
+      <text x="481" y="114.5" font-size="12.5" font-weight="600" fill="#0f172a">Codex · Antigravity</text>
+    </g>
+    <g class="pop p4">
+      <rect x="648" y="94" width="146" height="32" rx="9" fill="#f1f5f9" stroke="#dbe4f0"/>
+      <rect x="655" y="100" width="26" height="20" rx="5" fill="#d97706"/>
+      <text x="668" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" class="mono">MCP</text>
+      <text x="689" y="114.5" font-size="12.5" font-weight="600" fill="#0f172a">Agent Skills</text>
+    </g>
+    <g class="pop p5">
+      <rect x="806" y="94" width="150" height="32" rx="9" fill="#f1f5f9" stroke="#dbe4f0"/>
+      <rect x="813" y="100" width="26" height="20" rx="5" fill="#10b981"/>
+      <text x="826" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" class="mono">API</text>
+      <text x="847" y="114.5" font-size="12.5" font-weight="600" fill="#0f172a">Node · Python</text>
+    </g>
+
+  <!-- Row 1 Left: Multi-Repo Delivery Breakdown (261 MRs) -->
+  <rect x="20" y="148" width="568" height="190" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="42" y="180" font-size="16" font-weight="700" fill="#0f172a">Multi-Repo Delivery</text>
+  <text x="566" y="180" text-anchor="end" font-size="12.5" fill="#2563eb" class="mono">8 repos · 261 MRs</text>
+  <text x="42" y="201" font-size="12" fill="#64748b">Parallel multi-end shipping across Web, Mini Program, Mobile &amp; APIs</text>
+  <rect class="seg" x="42.0" y="218" width="250.9" height="12" rx="3" fill="#0d9488"/>
+    <rect class="seg" x="296.9" y="218" width="122.9" height="12" rx="3" fill="#2563eb"/>
+    <rect class="seg" x="423.8" y="218" width="92.2" height="12" rx="3" fill="#d97706"/>
+    <rect class="seg" x="519.9" y="218" width="46.1" height="12" rx="3" fill="#7c3aed"/>
+  <circle cx="47" cy="254" r="4" fill="#0d9488"/>
+    <text x="59" y="258" font-size="13" fill="#334155">维保 / 运管 Web</text>
+    <text x="284" y="258" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a" class="mono">128 MR</text>
+    <circle cx="315" cy="254" r="4" fill="#2563eb"/>
+    <text x="327" y="258" font-size="13" fill="#334155">人保 / 数字大屏</text>
+    <text x="552" y="258" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a" class="mono">62 MR</text>
+    <circle cx="47" cy="282" r="4" fill="#d97706"/>
+    <text x="59" y="286" font-size="13" fill="#334155">广告屏 / 小程序</text>
+    <text x="284" y="286" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a" class="mono">48 MR</text>
+    <circle cx="315" cy="282" r="4" fill="#7c3aed"/>
+    <text x="327" y="286" font-size="13" fill="#334155">服务端接口 / 公共库</text>
+    <text x="552" y="286" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a" class="mono">23 MR</text>
+  <text x="42" y="320" font-size="11" fill="#64748b" class="mono">29 core features · 17 bugs closed · Codex &amp; Antigravity + MCP / Skills</text>
+
+  <!-- Row 1 Right: Quantified Performance Benchmarks -->
+  <rect x="612" y="148" width="568" height="190" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="636" y="180" font-size="16" font-weight="700" fill="#0f172a">Performance Benchmarks</text>
+  <text x="1156" y="180" text-anchor="end" font-size="12.5" fill="#d97706" class="mono">Measured Impact</text>
+  <text x="636" y="201" font-size="12" fill="#64748b">Production speedups verified before &amp; after optimization</text>
+  <text x="636" y="222" font-size="12.8" fill="#334155">长列表卡顿率</text>
+    <rect x="758" y="212" width="210" height="11" rx="5.5" fill="#e2e8f0"/>
+    <rect class="bar b0" x="758" y="212" width="147.0" height="11" rx="5.5" fill="#0d9488"/>
+    <text x="980" y="222" font-size="12.5" font-weight="700" fill="#0d9488" class="mono">-70%</text>
+    <text x="1158" y="222" text-anchor="end" font-size="11.2" fill="#64748b" class="mono">SWR + 虚拟列表</text>
+    <text x="636" y="251" font-size="12.8" fill="#334155">校园首页启动</text>
+    <rect x="758" y="241" width="210" height="11" rx="5.5" fill="#e2e8f0"/>
+    <rect class="bar b1" x="758" y="241" width="121.8" height="11" rx="5.5" fill="#2563eb"/>
+    <text x="980" y="251" font-size="12.5" font-weight="700" fill="#2563eb" class="mono">-58%</text>
+    <text x="1158" y="251" text-anchor="end" font-size="11.2" fill="#64748b" class="mono">3.6s → 1.5s</text>
+    <text x="636" y="280" font-size="12.8" fill="#334155">前端构建耗时</text>
+    <rect x="758" y="270" width="210" height="11" rx="5.5" fill="#e2e8f0"/>
+    <rect class="bar b2" x="758" y="270" width="105.0" height="11" rx="5.5" fill="#d97706"/>
+    <text x="980" y="280" font-size="12.5" font-weight="700" fill="#d97706" class="mono">-50%</text>
+    <text x="1158" y="280" text-anchor="end" font-size="11.2" fill="#64748b" class="mono">5.0m → 2.5m</text>
+    <text x="636" y="309" font-size="12.8" fill="#334155">小程序冷启动</text>
+    <rect x="758" y="299" width="210" height="11" rx="5.5" fill="#e2e8f0"/>
+    <rect class="bar b3" x="758" y="299" width="69.3" height="11" rx="5.5" fill="#7c3aed"/>
+    <text x="980" y="309" font-size="12.5" font-weight="700" fill="#7c3aed" class="mono">-33%</text>
+    <text x="1158" y="309" text-anchor="end" font-size="11.2" fill="#64748b" class="mono">1.8s → 1.2s</text>
+
+  <!-- Row 2 Left: Writing Topic Distribution (Real 49 Articles) -->
+  <rect x="20" y="358" width="568" height="196" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="42" y="390" font-size="16" font-weight="700" fill="#0f172a">Writing Knowledge Map</text>
+  <text x="566" y="390" text-anchor="end" font-size="12.5" fill="#2563eb" class="mono">49 articles · 18.4K+ views</text>
+  <text x="42" y="408" font-size="11.5" fill="#64748b">Synced from Juejin to feifly.site/articles</text>
+  <text x="42" y="426" font-size="12.5" fill="#334155">工程化与工具</text>
+    <text x="278" y="426" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" class="mono">12 篇</text>
+    <rect x="42" y="433" width="236" height="7" rx="3.5" fill="#e2e8f0"/>
+    <rect class="bar b0" x="42" y="433" width="236.0" height="7" rx="3.5" fill="#2563eb"/>
+    <text x="310" y="426" font-size="12.5" fill="#334155">框架实践</text>
+    <text x="546" y="426" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" class="mono">10 篇</text>
+    <rect x="310" y="433" width="236" height="7" rx="3.5" fill="#e2e8f0"/>
+    <rect class="bar b1" x="310" y="433" width="196.7" height="7" rx="3.5" fill="#0d9488"/>
+    <text x="42" y="460" font-size="12.5" fill="#334155">语言基础</text>
+    <text x="278" y="460" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" class="mono">8 篇</text>
+    <rect x="42" y="467" width="236" height="7" rx="3.5" fill="#e2e8f0"/>
+    <rect class="bar b2" x="42" y="467" width="157.3" height="7" rx="3.5" fill="#d97706"/>
+    <text x="310" y="460" font-size="12.5" fill="#334155">跨端开发</text>
+    <text x="546" y="460" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" class="mono">7 篇</text>
+    <rect x="310" y="467" width="236" height="7" rx="3.5" fill="#e2e8f0"/>
+    <rect class="bar b3" x="310" y="467" width="137.7" height="7" rx="3.5" fill="#7c3aed"/>
+    <text x="42" y="494" font-size="12.5" fill="#334155">面试成长</text>
+    <text x="278" y="494" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" class="mono">7 篇</text>
+    <rect x="42" y="501" width="236" height="7" rx="3.5" fill="#e2e8f0"/>
+    <rect class="bar b0" x="42" y="501" width="137.7" height="7" rx="3.5" fill="#2563eb"/>
+    <text x="310" y="494" font-size="12.5" fill="#334155">服务端与网络</text>
+    <text x="546" y="494" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" class="mono">5 篇</text>
+    <rect x="310" y="501" width="236" height="7" rx="3.5" fill="#e2e8f0"/>
+    <rect class="bar b1" x="310" y="501" width="98.3" height="7" rx="3.5" fill="#0d9488"/>
+  <text x="42" y="537" font-size="11" fill="#64748b" class="mono">6 core tracks · 154 likes · 97 bookmarks · 9 competition awards</text>
+
+  <!-- Row 2 Right: Cumulative Writing Growth Trend (Real Monthly Curve) -->
+  <rect x="612" y="358" width="568" height="196" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="636" y="390" font-size="16" font-weight="700" fill="#0f172a">Cumulative Writing Curve</text>
+  <text x="1156" y="390" text-anchor="end" font-size="12.5" fill="#0d9488" class="mono">2025.01 – 2026.07</text>
+  <text x="636" y="408" font-size="11.5" fill="#64748b">Published technical notes accumulated over 19 months</text>
+
+  <path d="M654,512 H1152" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="645" y="515" text-anchor="end" font-size="10.5" fill="#64748b" class="mono">0</text>
+  <path d="M654,469 H1152" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="645" y="472" text-anchor="end" font-size="10.5" fill="#64748b" class="mono">25</text>
+  <path d="M654,426 H1152" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="645" y="429" text-anchor="end" font-size="10.5" fill="#64748b" class="mono">50</text>
+
+  <path class="area" d="M654.0,500.0 L692.3,493.1 L730.6,484.5 L768.9,472.4 L807.2,470.7 L845.5,469.0 L883.8,446.6 L922.2,444.9 L960.5,443.2 L998.8,441.5 L1037.1,434.6 L1075.4,431.2 L1113.7,429.4 L1152.0,427.7 L1152.0,512 L654.0,512 Z" fill="#0d9488" opacity="0.13"/>
+  <path class="trend" d="M654.0,500.0 L692.3,493.1 L730.6,484.5 L768.9,472.4 L807.2,470.7 L845.5,469.0 L883.8,446.6 L922.2,444.9 L960.5,443.2 L998.8,441.5 L1037.1,434.6 L1075.4,431.2 L1113.7,429.4 L1152.0,427.7" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle class="enddot" cx="1152.0" cy="427.7" r="5" fill="#d97706"/>
+  <text class="enddot mono" x="1144.0" y="418.7" text-anchor="end" font-size="11" font-weight="700" fill="#d97706">49 notes</text>
+
+  <text x="654" y="532" text-anchor="start" font-size="10.5" fill="#64748b" class="mono">2025/01</text>
+  <text x="884" y="532" text-anchor="middle" font-size="10.5" fill="#64748b" class="mono">2025/10</text>
+  <text x="1152" y="532" text-anchor="end" font-size="10.5" fill="#64748b" class="mono">2026/07</text>
+</svg>
